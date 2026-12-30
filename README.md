@@ -1,76 +1,90 @@
-"> HELLO, WORLD!"
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=AZZAHRA+KESYA+PUTRI;Aspiring+Young+Developer;Always+Learning+%26+Building" alt="Typing SVG" />
+<!-- ========================================= --><!-- AZZAHRA KESYA PUTRI | GITHUB PROFILE      --><!-- THEME: NEON GREEN / DARK HACKER           --><!-- ========================================= --><p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:031407,50:0A2612,100:031407&text=AZZAHRA%20KESYA%20PUTRI&fontColor=39FF14&fontSize=36&fontAlignY=45&animation=fadeIn&stroke=39FF14&strokeWidth=1" />
 </p><p align="center">
-  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-39FF14?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/ROLE-YOUNG%20DEVELOPER-39FF14?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=ASPIRING+YOUNG+DEVELOPER;LEARNING+TECHNOLOGY+%26+PROGRAMMING;CREATING+IDEAS+INTO+REALITY" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/●_STATUS-LEARNING_&_BUILDING-39FF14?style=for-the-badge&labelColor=061008" />
+  <img src="https://img.shields.io/badge/ROLE-YOUNG_DEVELOPER-39FF14?style=for-the-badge&labelColor=061008" />
 </p>---
 
-"> whoami"
+<div align="center">"01 / IDENTITY"
 
-const developer = {
-    name: "Azzahra Kesya Putri",
-    role: "Aspiring Young Developer",
-    interests: [
-        "Programming",
-        "Technology",
-        "Creative Writing",
-        "Photography",
-        "Video Editing"
-    ],
-    dream: "Orthopedic Surgeon",
-    motto: "Learn. Build. Improve."
-};
+ABOUT THE DEVELOPER
 
-I'm a student passionate about technology, creativity, and continuous learning. Currently exploring the world of programming and growing my skills as a young developer.
+Student • Programmer • Creative Thinker
+
+Interested in technology, programming, and creative exploration. Always learning, experimenting, and developing new skills.
+
+"Learn. Build. Improve."
+
+</div>---
+
+<div align="center">"02 / DEVELOPER ARSENAL"
+
+TECHNOLOGY & DEVELOPMENT
+
+</div><p align="center">
+  <img src="https://img.shields.io/badge/HTML5-39FF14?style=for-the-badge&logo=html5&logoColor=39FF14&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/CSS3-39FF14?style=for-the-badge&logo=css3&logoColor=39FF14&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-39FF14?style=for-the-badge&logo=javascript&logoColor=39FF14&labelColor=07120A" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/SUPABASE-39FF14?style=for-the-badge&logo=supabase&logoColor=39FF14&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/NETLIFY-39FF14?style=for-the-badge&logo=netlify&logoColor=39FF14&labelColor=07120A" />
+</p>---
+
+<div align="center">"03 / ACHIEVEMENT DATABASE"
+
+OLYMPIAD ACHIEVEMENTS
+
+</div><p align="center">
+  <img src="https://img.shields.io/badge/TOTAL-13_MEDALS-39FF14?style=for-the-badge&labelColor=07120A" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/GOLD-09-39FF14?style=for-the-badge&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/SILVER-04-39FF14?style=for-the-badge&labelColor=07120A" />
+</p>OLYMPIAD FIELD| RECORD
+Physics| 06×
+Indonesian Language| 01×
+Economics| 02×
 
 ---
 
-"> achievements"
+<div align="center">"04 / CREATIVE DIVISION"
 
-🏆 13 Olympiad Medals
+BEYOND PROGRAMMING
 
-- 9 Gold Medals
-- 4 Silver Medals
-
-Olympiad Field| Participation
-Physics| 6×
-Indonesian Language| 1×
-Economics| 2×
-
----
-
-"> creative_skills"
-- Writer
-- Photographer
-- Video Editor
-- Creative Designer
-
----
-
-"> tech_stack"
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-39FF14?style=for-the-badge&logo=html5&logoColor=39FF14&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/CSS3-39FF14?style=for-the-badge&logo=css3&logoColor=39FF14&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/JavaScript-39FF14?style=for-the-badge&logo=javascript&logoColor=39FF14&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Supabase-39FF14?style=for-the-badge&logo=supabase&logoColor=39FF14&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/GitHub-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Netlify-39FF14?style=for-the-badge&logo=netlify&logoColor=39FF14&labelColor=0D1117" />
+</div><p align="center">
+  <img src="https://img.shields.io/badge/WRITER-39FF14?style=for-the-badge&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/PHOTOGRAPHER-39FF14?style=for-the-badge&labelColor=07120A" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/VIDEO_EDITOR-39FF14?style=for-the-badge&labelColor=07120A" />
+  <img src="https://img.shields.io/badge/CREATIVE_DESIGNER-39FF14?style=for-the-badge&labelColor=07120A" />
 </p>---
 
-"> github_activity"
+<div align="center">"05 / FUTURE VISION"
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Azz-Kesya&show_icons=true&hide_border=true&title_color=39FF14&icon_color=39FF14&text_color=39FF14&bg_color=0D1117" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azz-Kesya&layout=compact&hide_border=true&title_color=39FF14&text_color=39FF14&bg_color=0D1117" width="49%" />
-</p><p align="center">
-  <img src="https://raw.githubusercontent.com/Azz-Kesya/Azz-Kesya/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>---
+DREAM BIG. WORK CONSISTENTLY.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer&text=KEEP%20LEARNING.%20KEEP%20BUILDING.&fontColor=39FF14&fontSize=18" width="100%" />
-</p><p align="center">
-  `// End of file. The journey continues.`
-</p>
+"ASPIRING DEVELOPER" → "FUTURE ORTHOPEDIC SURGEON"
+
+</div>---
+
+<div align="center">"06 / GITHUB ACTIVITY"
+
+CONTRIBUTION TRACKER
+
+<img width="100%" src="https://raw.githubusercontent.com/Azz-Kesya/Azz-Kesya/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" /></div>---
+
+<div align="center">"07 / ESTABLISH CONNECTION"
+
+FIND ME ON INSTAGRAM
+
+<a href="https://www.instagram.com/az.z4hraaaa/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-@az.z4hraaaa-39FF14?style=for-the-badge&logo=instagram&logoColor=39FF14&labelColor=07120A" />
+</a><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=39FF14" width="100%" />"KEEP LEARNING. KEEP BUILDING. KEEP GROWING."
+
+<sub>// End of file. The journey continues.</sub>
+
+</div>
